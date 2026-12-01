@@ -1,5 +1,5 @@
 ---
-title: Craft T-shirt
+title: test article
 price: 19.99
 brand: Craft
 image: /images/uploads/12-95.jpg
